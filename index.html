@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Brand | Balloon Event Decorations</title>
+  <meta name="description" content="Balloon arches, garlands and full event decorating for birthdays, weddings and corporate events.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="logo">Your<span>Brand</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#process">How It Works</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact" class="btn btn-small">Get a Quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Balloon decor that makes every event unforgettable</h1>
+        <p>Arches, garlands, backdrops and full-room styling for birthdays, weddings, baby showers and corporate events.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Book Your Event</a>
+          <a href="#gallery" class="btn btn-outline">See Our Work</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="balloon b1"></span>
+        <span class="balloon b2"></span>
+        <span class="balloon b3"></span>
+        <span class="balloon b4"></span>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Our Services</h2>
+      <p class="section-intro">Placeholder text describing what you offer.</p>
+      <div class="grid grid-4">
+        <article class="card"><div class="icon">🎈</div><h3>Balloon Arches</h3><p>Organic and classic arches in any color palette.</p></article>
+        <article class="card"><div class="icon">🎉</div><h3>Garlands &amp; Backdrops</h3><p>Photo-ready walls and table-side displays.</p></article>
+        <article class="card"><div class="icon">💍</div><h3>Weddings</h3><p>Elegant styling for ceremonies and receptions.</p></article>
+        <article class="card"><div class="icon">🏢</div><h3>Corporate Events</h3><p>Branded decor for launches and celebrations.</p></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <h2>Gallery</h2>
+      <p class="section-intro">Replace these tiles with photos of your work.</p>
+      <div class="gallery">
+        <div class="tile t1">Birthday</div>
+        <div class="tile t2">Wedding</div>
+        <div class="tile t3">Baby Shower</div>
+        <div class="tile t4">Corporate</div>
+        <div class="tile t5">Graduation</div>
+        <div class="tile t6">Anniversary</div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li><span>1</span><h3>Tell Us Your Vision</h3><p>Share the date, venue, theme and colors.</p></li>
+        <li><span>2</span><h3>Get a Custom Quote</h3><p>We send a design concept and pricing.</p></li>
+        <li><span>3</span><h3>We Set Up</h3><p>Our team installs everything before guests arrive.</p></li>
+        <li><span>4</span><h3>Enjoy the Party</h3><p>We handle takedown so you don't have to.</p></li>
+      </ol>
+    </section>
+
+    <section id="testimonials" class="section section-alt">
+      <h2>Happy Clients</h2>
+      <div class="grid grid-3">
+        <blockquote class="card">“Placeholder review. The decor looked amazing and set up was on time.”<cite>Client Name</cite></blockquote>
+        <blockquote class="card">“Placeholder review. Everyone asked who did our balloons.”<cite>Client Name</cite></blockquote>
+        <blockquote class="card">“Placeholder review. Easy to work with and creative.”<cite>Client Name</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Request a Quote</h2>
+      <div class="contact-wrap">
+        <form class="form" id="quote-form" novalidate>
+          <label>Name <input type="text" name="name" required></label>
+          <label>Email <input type="email" name="email" required></label>
+          <label>Event date <input type="date" name="date"></label>
+          <label>Event type
+            <select name="type">
+              <option>Birthday</option><option>Wedding</option><option>Baby Shower</option><option>Corporate</option><option>Other</option>
+            </select>
+          </label>
+          <label>Details <textarea name="details" rows="4"></textarea></label>
+          <button type="submit" class="btn">Send Request</button>
+          <p class="form-msg" id="form-msg" role="status"></p>
+        </form>
+        <div class="contact-info">
+          <h3>Get in touch</h3>
+          <p>📞 (555) 123-4567</p>
+          <p>✉️ hello@yourbrand.example</p>
+          <p>📍 Your City, Your State</p>
+          <p>Placeholder service area and hours.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Brand. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
